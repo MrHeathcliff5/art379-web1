@@ -1,0 +1,25 @@
+h1 {color:red; font-size:42px; font-family: Impact, Haettenschweiler;}
+h2 {color:green;}
+p {color:skyblue;}
+body {background-color:indianred;}
+
+.div1 {
+    background-color: beige;
+    width: 50%; /* this is responsive to browser */
+    height: 200px;
+    margin: 25px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 15px;
+}
+
+.div2 {
+    background-color: rosybrown;
+    width: 200px;
+    height: 200px;
+    margin: 25px;
+    padding: 10px;
+    border-top: 10px solid black;
+    border-left: 10px solid black;
+    border-radius: 25px;
+}
